@@ -1,0 +1,44 @@
+@import "highlight.js/styles/github-dark.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base text-ink antialiased;
+}
+
+.prose-content h3 {
+  @apply mt-8 text-xl font-semibold text-ink;
+}
+
+.prose-content p {
+  @apply leading-8 text-slate-700;
+}
+
+.prose-content ul,
+.prose-content ol {
+  @apply my-4 space-y-2 pl-6 text-slate-700;
+}
+
+.prose-content li {
+  @apply marker:text-accent;
+}
+
+.prose-content code:not(pre code) {
+  @apply rounded-md bg-slate-100 px-1.5 py-0.5 text-sm text-accent2;
+}
+
+.prose-content pre {
+  @apply overflow-x-auto rounded-xl border border-slate-200 bg-[#0f172a] p-4 text-sm text-slate-100 shadow-card;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
