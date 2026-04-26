@@ -15,35 +15,30 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# Env (secrets)
+# Env (keep examples if you add them)
 .env
 .env*.local
-.env.development.local
-.env.test.local
-.env.production.local
 
 # Vercel
 .vercel
 
 # TypeScript
 *.tsbuildinfo
+next-env.d.ts
 
 # Testing / coverage
 coverage/
-.nyc_output/
 
-# IDE / OS
+# IDE
 .idea/
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+
+# OS
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
 
-# Turbopack (if used)
+# Misc
+*.pem
 .turbo
-
-# Optional: Cursor / local scratch assets (uncomment if you do not want these in git)
-# assets/
